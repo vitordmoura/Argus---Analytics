@@ -1,0 +1,158 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<Earth_Explorer_File xmlns="http://gs2.esa.int/DATA_STRUCTURE/olqcReport">
+    <Earth_Explorer_Header>
+        <Fixed_Header>
+            <File_Name>S2C_OPER_MSI_L1C_DS_2CPS_20260528T163849_S20260528T132229_FORMAT_CORRECTNESS_report.xml</File_Name>
+            <File_Description>Report produced by OLQC-SC</File_Description>
+            <Notes></Notes>
+            <Mission>S2C</Mission>
+            <File_Class>OPER</File_Class>
+            <File_Type>REP_OLQCPA</File_Type>
+            <Validity_Period>
+                <Validity_Start>UTC=2025-02-11T00:00:00</Validity_Start>
+                <Validity_Stop>UTC=2100-01-01T00:00:00</Validity_Stop>
+            </Validity_Period>
+            <File_Version>2</File_Version>
+            <Source>
+                <System>OLQC-SC</System>
+                <Creator>OLQC-SC</Creator>
+                <Creator_Version>06.05.00</Creator_Version>
+                <Creation_Date>UTC=2026-05-28T17:56:53</Creation_Date>
+            </Source>
+        </Fixed_Header>
+    </Earth_Explorer_Header>
+    <Data_Block type="xml">
+        <report gippVersion="1.0" globalStatus="PASSED" date="2026-05-28T17:56:53.311Z">
+            <checkList>
+                <parentID>S2C_OPER_GIP_OLQCPA_MPC__20250210T000044_V20250211T000000</parentID>
+                <name>FORMAT_CORRECTNESS</name>
+                <version>1.0</version>
+                <item url="/mnt/nfs-l1-04/l1-processing/processing-id-55397-2026-05-28-16-58-03/TaskTable_20260528T165803/FORMAT_METADATA_DS_L1C/output/PDI_DS/S2C_OPER_MSI_L1C_DS_2CPS_20260528T163849_S20260528T132229_N05.12/" className="PDI Level 1C Datastrip Folder" name="S2C_OPER_MSI_L1C_DS_2CPS_20260528T163849_S20260528T132229_N05.12" class="http://www.esa.int/s2#pdi_level_1c_datastrip_container"/>
+                <check>
+                    <inspection creation="2026-05-28T17:56:52.948Z" duration="67" execution="2026-05-28T17:56:53.210Z" id="acquisitionPeriodExists" item="S2C_OPER_MSI_L1C_DS_2CPS_20260528T163849_S20260528T132229_N05.12" itemURL="/mnt/nfs-l1-04/l1-processing/processing-id-55397-2026-05-28-16-58-03/TaskTable_20260528T165803/FORMAT_METADATA_DS_L1C/output/PDI_DS/S2C_OPER_MSI_L1C_DS_2CPS_20260528T163849_S20260528T132229_N05.12/" name="Checks if Acquisition Period is present. " priority="5" processingStatus="done" status="PASSED"/>
+                    <message contentType="text/plain">Acquisition Period exists.</message>
+                </check>
+                <check>
+                    <inspection creation="2026-05-28T17:56:53.312Z" duration="27" execution="2026-05-28T17:56:53.363Z" id="acquisitionPeriodCategory" item="S2C_OPER_MSI_L1C_DS_2CPS_20260528T163849_S20260528T132229_N05.12" itemURL="/mnt/nfs-l1-04/l1-processing/processing-id-55397-2026-05-28-16-58-03/TaskTable_20260528T165803/FORMAT_METADATA_DS_L1C/output/PDI_DS/S2C_OPER_MSI_L1C_DS_2CPS_20260528T163849_S20260528T132229_N05.12/" name="Checks if Acquisition Period Category is correctly defined. " priority="5" processingStatus="done" status="PASSED"/>
+                    <message contentType="text/plain">Acquisition Period Category is Ok.</message>
+                </check>
+                <check>
+                    <inspection creation="2026-05-28T17:56:53.408Z" duration="17" execution="2026-05-28T17:56:53.465Z" id="processingCategory" item="S2C_OPER_MSI_L1C_DS_2CPS_20260528T163849_S20260528T132229_N05.12" itemURL="/mnt/nfs-l1-04/l1-processing/processing-id-55397-2026-05-28-16-58-03/TaskTable_20260528T165803/FORMAT_METADATA_DS_L1C/output/PDI_DS/S2C_OPER_MSI_L1C_DS_2CPS_20260528T163849_S20260528T132229_N05.12/" name="Checks if Processing Category is correctly defined. " priority="5" processingStatus="done" status="PASSED"/>
+                    <message contentType="text/plain">Processing Category is Ok.</message>
+                </check>
+                <check>
+                    <inspection creation="2026-05-28T17:56:53.502Z" duration="21" execution="2026-05-28T17:56:53.608Z" id="processingClassification" item="S2C_OPER_MSI_L1C_DS_2CPS_20260528T163849_S20260528T132229_N05.12" itemURL="/mnt/nfs-l1-04/l1-processing/processing-id-55397-2026-05-28-16-58-03/TaskTable_20260528T165803/FORMAT_METADATA_DS_L1C/output/PDI_DS/S2C_OPER_MSI_L1C_DS_2CPS_20260528T163849_S20260528T132229_N05.12/" name="Checks if Processing Classification is correctly defined. " priority="5" processingStatus="done" status="PASSED"/>
+                    <message contentType="text/plain">Processing Classification is Ok.</message>
+                </check>
+                <check>
+                    <inspection creation="2026-05-28T17:56:53.648Z" duration="149" execution="2026-05-28T17:56:53.719Z" id="extraData" item="S2C_OPER_MSI_L1C_DS_2CPS_20260528T163849_S20260528T132229_N05.12" itemURL="/mnt/nfs-l1-04/l1-processing/processing-id-55397-2026-05-28-16-58-03/TaskTable_20260528T165803/FORMAT_METADATA_DS_L1C/output/PDI_DS/S2C_OPER_MSI_L1C_DS_2CPS_20260528T163849_S20260528T132229_N05.12/" name="Checks if Extra Files are present in product directory. " priority="5" processingStatus="done" status="PASSED"/>
+                    <message contentType="text/plain">No Extra Files found in product directory.</message>
+                </check>
+                <check>
+                    <inspection creation="2026-05-28T17:56:53.888Z" duration="241" execution="2026-05-28T17:56:53.941Z" id="annotationClassification" item="S2C_OPER_MSI_L1C_DS_2CPS_20260528T163849_S20260528T132229_N05.12" itemURL="/mnt/nfs-l1-04/l1-processing/processing-id-55397-2026-05-28-16-58-03/TaskTable_20260528T165803/FORMAT_METADATA_DS_L1C/output/PDI_DS/S2C_OPER_MSI_L1C_DS_2CPS_20260528T163849_S20260528T132229_N05.12/" name="Checks if Annotation Classification is correctly defined. " priority="5" processingStatus="done" status="PASSED"/>
+                    <message contentType="text/plain">No Index classification in product.</message>
+                </check>
+                <check>
+                    <inspection creation="2026-05-28T17:56:54.198Z" duration="26" execution="2026-05-28T17:56:54.218Z" id="acquisitionPeriodClassification" item="S2C_OPER_MSI_L1C_DS_2CPS_20260528T163849_S20260528T132229_N05.12" itemURL="/mnt/nfs-l1-04/l1-processing/processing-id-55397-2026-05-28-16-58-03/TaskTable_20260528T165803/FORMAT_METADATA_DS_L1C/output/PDI_DS/S2C_OPER_MSI_L1C_DS_2CPS_20260528T163849_S20260528T132229_N05.12/" name="Checks if Acquisition Period Classification is correctly defined. " priority="5" processingStatus="done" status="PASSED"/>
+                    <message contentType="text/plain">Acquisition Period Classification is Ok.</message>
+                </check>
+                <check>
+                    <inspection creation="2026-05-28T17:56:54.267Z" duration="105" execution="2026-05-28T17:56:54.625Z" id="hrefExist" item="S2C_OPER_MSI_L1C_DS_2CPS_20260528T163849_S20260528T132229_N05.12" itemURL="/mnt/nfs-l1-04/l1-processing/processing-id-55397-2026-05-28-16-58-03/TaskTable_20260528T165803/FORMAT_METADATA_DS_L1C/output/PDI_DS/S2C_OPER_MSI_L1C_DS_2CPS_20260528T163849_S20260528T132229_N05.12/" name="Checks if all external references are present in the product directory. " priority="5" processingStatus="done" status="PASSED"/>
+                    <message contentType="text/plain">All external references are present in the product directory.</message>
+                </check>
+                <check>
+                    <inspection creation="2026-05-28T17:56:54.733Z" duration="51" execution="2026-05-28T17:56:54.796Z" id="platformCategory" item="S2C_OPER_MSI_L1C_DS_2CPS_20260528T163849_S20260528T132229_N05.12" itemURL="/mnt/nfs-l1-04/l1-processing/processing-id-55397-2026-05-28-16-58-03/TaskTable_20260528T165803/FORMAT_METADATA_DS_L1C/output/PDI_DS/S2C_OPER_MSI_L1C_DS_2CPS_20260528T163849_S20260528T132229_N05.12/" name="Checks if Platform Category is correctly defined. " priority="5" processingStatus="done" status="PASSED"/>
+                    <message contentType="text/plain">Platform Category is Ok.</message>
+                </check>
+                <check>
+                    <inspection creation="2026-05-28T17:56:54.868Z" duration="2228" execution="2026-05-28T17:56:54.929Z" id="checkMetadata" item="S2C_OPER_MSI_L1C_DS_2CPS_20260528T163849_S20260528T132229_N05.12" itemURL="/mnt/nfs-l1-04/l1-processing/processing-id-55397-2026-05-28-16-58-03/TaskTable_20260528T165803/FORMAT_METADATA_DS_L1C/output/PDI_DS/S2C_OPER_MSI_L1C_DS_2CPS_20260528T163849_S20260528T132229_N05.12/" name="Metadata file check. " priority="5" processingStatus="done" status="PASSED"/>
+                    <message contentType="text/plain">Metadata file is present.</message>
+                </check>
+                <check>
+                    <inspection creation="2026-05-28T17:56:57.223Z" duration="106" execution="2026-05-28T17:56:57.269Z" id="gridReferenceCategory" item="S2C_OPER_MSI_L1C_DS_2CPS_20260528T163849_S20260528T132229_N05.12" itemURL="/mnt/nfs-l1-04/l1-processing/processing-id-55397-2026-05-28-16-58-03/TaskTable_20260528T165803/FORMAT_METADATA_DS_L1C/output/PDI_DS/S2C_OPER_MSI_L1C_DS_2CPS_20260528T163849_S20260528T132229_N05.12/" name="Checks if Grid Reference Category is correctly defined. " priority="5" processingStatus="done" status="PASSED"/>
+                    <message contentType="text/plain">No Index classification in product.</message>
+                </check>
+                <check>
+                    <inspection creation="2026-05-28T17:56:57.377Z" duration="55" execution="2026-05-28T17:56:57.415Z" id="informationClassification" item="S2C_OPER_MSI_L1C_DS_2CPS_20260528T163849_S20260528T132229_N05.12" itemURL="/mnt/nfs-l1-04/l1-processing/processing-id-55397-2026-05-28-16-58-03/TaskTable_20260528T165803/FORMAT_METADATA_DS_L1C/output/PDI_DS/S2C_OPER_MSI_L1C_DS_2CPS_20260528T163849_S20260528T132229_N05.12/" name="Checks if Information Classification is correctly defined. " priority="5" processingStatus="done" status="PASSED"/>
+                    <message contentType="text/plain">Classification ok for : S2_Level-1C_Datastrip_Information</message>
+                </check>
+                <check>
+                    <inspection creation="2026-05-28T17:56:57.478Z" duration="88" execution="2026-05-28T17:56:57.506Z" id="orbitReferenceClassification" item="S2C_OPER_MSI_L1C_DS_2CPS_20260528T163849_S20260528T132229_N05.12" itemURL="/mnt/nfs-l1-04/l1-processing/processing-id-55397-2026-05-28-16-58-03/TaskTable_20260528T165803/FORMAT_METADATA_DS_L1C/output/PDI_DS/S2C_OPER_MSI_L1C_DS_2CPS_20260528T163849_S20260528T132229_N05.12/" name="Checks if Orbit Reference Classification is correctly defined. " priority="5" processingStatus="done" status="PASSED"/>
+                    <message contentType="text/plain">Classification ok for : measurementOrbitReference</message>
+                </check>
+                <check>
+                    <inspection creation="2026-05-28T17:56:57.597Z" duration="63" execution="2026-05-28T17:56:57.631Z" id="qualityInformationClassification" item="S2C_OPER_MSI_L1C_DS_2CPS_20260528T163849_S20260528T132229_N05.12" itemURL="/mnt/nfs-l1-04/l1-processing/processing-id-55397-2026-05-28-16-58-03/TaskTable_20260528T165803/FORMAT_METADATA_DS_L1C/output/PDI_DS/S2C_OPER_MSI_L1C_DS_2CPS_20260528T163849_S20260528T132229_N05.12/" name="Checks if Quality Information Classification is correctly defined. " priority="5" processingStatus="done" status="PASSED"/>
+                    <message contentType="text/plain">No Index classification in product.</message>
+                </check>
+                <check>
+                    <inspection creation="2026-05-28T17:56:57.702Z" duration="7" execution="2026-05-28T17:56:57.745Z" id="checkSafeManifest" item="S2C_OPER_MSI_L1C_DS_2CPS_20260528T163849_S20260528T132229_N05.12" itemURL="/mnt/nfs-l1-04/l1-processing/processing-id-55397-2026-05-28-16-58-03/TaskTable_20260528T165803/FORMAT_METADATA_DS_L1C/output/PDI_DS/S2C_OPER_MSI_L1C_DS_2CPS_20260528T163849_S20260528T132229_N05.12/" name="Safe Manifest check. " priority="5" processingStatus="done" status="PASSED"/>
+                    <message contentType="text/plain">Safe manifest present.</message>
+                </check>
+                <check>
+                    <inspection creation="2026-05-28T17:56:57.754Z" duration="39" execution="2026-05-28T17:56:57.807Z" id="frameSetClassification" item="S2C_OPER_MSI_L1C_DS_2CPS_20260528T163849_S20260528T132229_N05.12" itemURL="/mnt/nfs-l1-04/l1-processing/processing-id-55397-2026-05-28-16-58-03/TaskTable_20260528T165803/FORMAT_METADATA_DS_L1C/output/PDI_DS/S2C_OPER_MSI_L1C_DS_2CPS_20260528T163849_S20260528T132229_N05.12/" name="Checks if MeasurementFrameSet Classification is correctly defined. " priority="5" processingStatus="done" status="PASSED"/>
+                    <message contentType="text/plain">Classification ok for : measurementFrameSet</message>
+                </check>
+                <check>
+                    <inspection creation="2026-05-28T17:56:57.849Z" duration="59" execution="2026-05-28T17:56:57.898Z" id="schemaClassification" item="S2C_OPER_MSI_L1C_DS_2CPS_20260528T163849_S20260528T132229_N05.12" itemURL="/mnt/nfs-l1-04/l1-processing/processing-id-55397-2026-05-28-16-58-03/TaskTable_20260528T165803/FORMAT_METADATA_DS_L1C/output/PDI_DS/S2C_OPER_MSI_L1C_DS_2CPS_20260528T163849_S20260528T132229_N05.12/" name="Checks if Schema Classification is correctly defined. " priority="5" processingStatus="done" status="PASSED"/>
+                    <message contentType="text/plain">Classification ok for : S2_Level-1C_Datastrip_Schema, Inventory_Metadata_Schema, OLQC_Report_Schema</message>
+                </check>
+                <check>
+                    <inspection creation="2026-05-28T17:56:57.959Z" duration="74" execution="2026-05-28T17:56:58.018Z" id="annotationCategory" item="S2C_OPER_MSI_L1C_DS_2CPS_20260528T163849_S20260528T132229_N05.12" itemURL="/mnt/nfs-l1-04/l1-processing/processing-id-55397-2026-05-28-16-58-03/TaskTable_20260528T165803/FORMAT_METADATA_DS_L1C/output/PDI_DS/S2C_OPER_MSI_L1C_DS_2CPS_20260528T163849_S20260528T132229_N05.12/" name="Checks if Annotation Category is correctly defined. " priority="5" processingStatus="done" status="PASSED"/>
+                    <message contentType="text/plain">No Index classification in product.</message>
+                </check>
+                <check>
+                    <inspection creation="2026-05-28T17:56:58.094Z" duration="62" execution="2026-05-28T17:56:58.132Z" id="frameSetCategory" item="S2C_OPER_MSI_L1C_DS_2CPS_20260528T163849_S20260528T132229_N05.12" itemURL="/mnt/nfs-l1-04/l1-processing/processing-id-55397-2026-05-28-16-58-03/TaskTable_20260528T165803/FORMAT_METADATA_DS_L1C/output/PDI_DS/S2C_OPER_MSI_L1C_DS_2CPS_20260528T163849_S20260528T132229_N05.12/" name="Checks if MeasurementFrameSet Category is correctly defined. " priority="5" processingStatus="done" status="PASSED"/>
+                    <message contentType="text/plain">Category ok for : measurementFrameSet</message>
+                </check>
+                <check>
+                    <inspection creation="2026-05-28T17:56:58.196Z" duration="37" execution="2026-05-28T17:56:58.221Z" id="processingExists" item="S2C_OPER_MSI_L1C_DS_2CPS_20260528T163849_S20260528T132229_N05.12" itemURL="/mnt/nfs-l1-04/l1-processing/processing-id-55397-2026-05-28-16-58-03/TaskTable_20260528T165803/FORMAT_METADATA_DS_L1C/output/PDI_DS/S2C_OPER_MSI_L1C_DS_2CPS_20260528T163849_S20260528T132229_N05.12/" name="Checks if Processing metadata is present. " priority="5" processingStatus="done" status="PASSED"/>
+                    <message contentType="text/plain">Processing exists.</message>
+                </check>
+                <check>
+                    <inspection creation="2026-05-28T17:56:58.260Z" duration="56" execution="2026-05-28T17:56:58.292Z" id="orbitReferenceCategory" item="S2C_OPER_MSI_L1C_DS_2CPS_20260528T163849_S20260528T132229_N05.12" itemURL="/mnt/nfs-l1-04/l1-processing/processing-id-55397-2026-05-28-16-58-03/TaskTable_20260528T165803/FORMAT_METADATA_DS_L1C/output/PDI_DS/S2C_OPER_MSI_L1C_DS_2CPS_20260528T163849_S20260528T132229_N05.12/" name="Checks if Orbit Reference Category is correctly defined. " priority="5" processingStatus="done" status="PASSED"/>
+                    <message contentType="text/plain">Category ok for : measurementOrbitReference</message>
+                </check>
+                <check>
+                    <inspection creation="2026-05-28T17:56:58.350Z" duration="8" execution="2026-05-28T17:56:58.379Z" id="platformClassification" item="S2C_OPER_MSI_L1C_DS_2CPS_20260528T163849_S20260528T132229_N05.12" itemURL="/mnt/nfs-l1-04/l1-processing/processing-id-55397-2026-05-28-16-58-03/TaskTable_20260528T165803/FORMAT_METADATA_DS_L1C/output/PDI_DS/S2C_OPER_MSI_L1C_DS_2CPS_20260528T163849_S20260528T132229_N05.12/" name="Checks if Platform Classification is correctly defined. " priority="5" processingStatus="done" status="PASSED"/>
+                    <message contentType="text/plain">Platform Classification is Ok.</message>
+                </check>
+                <check>
+                    <inspection creation="2026-05-28T17:56:58.400Z" duration="66" execution="2026-05-28T17:56:58.446Z" id="indexClassification" item="S2C_OPER_MSI_L1C_DS_2CPS_20260528T163849_S20260528T132229_N05.12" itemURL="/mnt/nfs-l1-04/l1-processing/processing-id-55397-2026-05-28-16-58-03/TaskTable_20260528T165803/FORMAT_METADATA_DS_L1C/output/PDI_DS/S2C_OPER_MSI_L1C_DS_2CPS_20260528T163849_S20260528T132229_N05.12/" name="Checks if Index Classification is correctly defined. " priority="5" processingStatus="done" status="PASSED"/>
+                    <message contentType="text/plain">No Index classification in product.</message>
+                </check>
+                <check>
+                    <inspection creation="2026-05-28T17:57:01.337Z" duration="0" execution="2026-05-28T17:57:01.371Z" id="Start_Stop_Time" item="S2C_OPER_MTD_L1C_DS_2CPS_20260528T163849_S20260528T132229.xml" itemURL="/mnt/nfs-l1-04/l1-processing/processing-id-55397-2026-05-28-16-58-03/TaskTable_20260528T165803/FORMAT_METADATA_DS_L1C/output/PDI_DS/S2C_OPER_MSI_L1C_DS_2CPS_20260528T163849_S20260528T132229_N05.12/S2C_OPER_MTD_L1C_DS_2CPS_20260528T163849_S20260528T132229.xml" name="Check start/stop time validity. " priority="5" processingStatus="done" status="PASSED"/>
+                    <message contentType="text/plain">Sensing period is valid. </message>
+                    <extraValues>
+                        <value name="SENSING_START">2026-05-28T13:22:29.457Z</value>
+                        <value name="SENSING_STOP">2026-05-28T13:31:45.053Z</value>
+                    </extraValues>
+                </check>
+                <check>
+                    <inspection creation="2026-05-28T17:57:13.249Z" duration="6" execution="2026-05-28T17:57:13.254Z" id="gridReferenceClassification" item="S2C_OPER_MSI_L1C_DS_2CPS_20260528T163849_S20260528T132229_N05.12" itemURL="/mnt/nfs-l1-04/l1-processing/processing-id-55397-2026-05-28-16-58-03/TaskTable_20260528T165803/FORMAT_METADATA_DS_L1C/output/PDI_DS/S2C_OPER_MSI_L1C_DS_2CPS_20260528T163849_S20260528T132229_N05.12/" name="Checks if Grid Reference Classification is correctly defined. " priority="5" processingStatus="done" status="PASSED"/>
+                    <message contentType="text/plain">No Index classification in product.</message>
+                </check>
+                <check>
+                    <inspection creation="2026-05-28T17:57:13.261Z" duration="30" execution="2026-05-28T17:57:13.273Z" id="idReferences" item="S2C_OPER_MSI_L1C_DS_2CPS_20260528T163849_S20260528T132229_N05.12" itemURL="/mnt/nfs-l1-04/l1-processing/processing-id-55397-2026-05-28-16-58-03/TaskTable_20260528T165803/FORMAT_METADATA_DS_L1C/output/PDI_DS/S2C_OPER_MSI_L1C_DS_2CPS_20260528T163849_S20260528T132229_N05.12/" name="Checks if all the Id References defined in the product are valid. " priority="5" processingStatus="done" status="PASSED"/>
+                    <message contentType="text/plain">All the Id References defined in the product are valid.</message>
+                </check>
+                <check>
+                    <inspection creation="2026-05-28T17:57:13.304Z" duration="7" execution="2026-05-28T17:57:13.309Z" id="indexCategory" item="S2C_OPER_MSI_L1C_DS_2CPS_20260528T163849_S20260528T132229_N05.12" itemURL="/mnt/nfs-l1-04/l1-processing/processing-id-55397-2026-05-28-16-58-03/TaskTable_20260528T165803/FORMAT_METADATA_DS_L1C/output/PDI_DS/S2C_OPER_MSI_L1C_DS_2CPS_20260528T163849_S20260528T132229_N05.12/" name="Checks if Index Category is correctly defined. " priority="5" processingStatus="done" status="PASSED"/>
+                    <message contentType="text/plain">No Index classification in product.</message>
+                </check>
+                <check>
+                    <inspection creation="2026-05-28T17:57:13.317Z" duration="7" execution="2026-05-28T17:57:13.322Z" id="schemaCategory" item="S2C_OPER_MSI_L1C_DS_2CPS_20260528T163849_S20260528T132229_N05.12" itemURL="/mnt/nfs-l1-04/l1-processing/processing-id-55397-2026-05-28-16-58-03/TaskTable_20260528T165803/FORMAT_METADATA_DS_L1C/output/PDI_DS/S2C_OPER_MSI_L1C_DS_2CPS_20260528T163849_S20260528T132229_N05.12/" name="Checks if Schema Category is correctly defined. " priority="5" processingStatus="done" status="PASSED"/>
+                    <message contentType="text/plain">Category ok for : S2_Level-1C_Datastrip_Schema, Inventory_Metadata_Schema, OLQC_Report_Schema</message>
+                </check>
+                <check>
+                    <inspection creation="2026-05-28T17:57:13.330Z" duration="6" execution="2026-05-28T17:57:13.335Z" id="qualityInformationCategory" item="S2C_OPER_MSI_L1C_DS_2CPS_20260528T163849_S20260528T132229_N05.12" itemURL="/mnt/nfs-l1-04/l1-processing/processing-id-55397-2026-05-28-16-58-03/TaskTable_20260528T165803/FORMAT_METADATA_DS_L1C/output/PDI_DS/S2C_OPER_MSI_L1C_DS_2CPS_20260528T163849_S20260528T132229_N05.12/" name="Checks if Quality Information Category is correctly defined. " priority="5" processingStatus="done" status="PASSED"/>
+                    <message contentType="text/plain">No Index classification in product.</message>
+                </check>
+                <check>
+                    <inspection creation="2026-05-28T17:57:13.342Z" duration="8" execution="2026-05-28T17:57:13.347Z" id="informationCategory" item="S2C_OPER_MSI_L1C_DS_2CPS_20260528T163849_S20260528T132229_N05.12" itemURL="/mnt/nfs-l1-04/l1-processing/processing-id-55397-2026-05-28-16-58-03/TaskTable_20260528T165803/FORMAT_METADATA_DS_L1C/output/PDI_DS/S2C_OPER_MSI_L1C_DS_2CPS_20260528T163849_S20260528T132229_N05.12/" name="Checks if Information Category is correctly defined. " priority="5" processingStatus="done" status="PASSED"/>
+                    <message contentType="text/plain">Category ok for : S2_Level-1C_Datastrip_Information</message>
+                </check>
+            </checkList>
+        </report>
+    </Data_Block>
+</Earth_Explorer_File>

@@ -1,0 +1,13 @@
+item,valor
+Produto Sentinel-2,S2C_MSIL1C_20260528T132231_N0512_R038_T23KLR_20260528T163849.SAFE
+Nível de processamento,Level-1C
+Satélite,Sentinel-2C
+Data de aquisição,2026-05-28T13:22:31.024Z
+Cobertura de nuvens,13.425281928354
+Pixels válidos,236702
+Melhor k,4
+Score médio ambiental,50.13074493408203
+Área em risco alto (%),19.408370017997314
+Área em risco crítico (%),0.0
+MAE do modelo de score,0.06799845091369491
+R2 do modelo de score,0.9943569603528993

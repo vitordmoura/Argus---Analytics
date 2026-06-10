@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?><Earth_Explorer_File xmlns="http://gs2.esa.int/DATA_STRUCTURE/olqcReport">
+    <Earth_Explorer_Header>
+        <Fixed_Header>
+            <File_Name>GRANULE/L1C_T23KLR_A009017_20260528T132229/QI_DATA/SENSOR_QUALITY.xml</File_Name>
+            <File_Description>Report produced by OLQC-SC</File_Description>
+            <Notes/>
+            <Mission>S2C</Mission>
+            <File_Class>OPER</File_Class>
+            <File_Type>REP_OLQCPA</File_Type>
+            <Validity_Period>
+                <Validity_Start>UTC=2025-02-11T00:00:00</Validity_Start>
+                <Validity_Stop>UTC=2100-01-01T00:00:00</Validity_Stop>
+            </Validity_Period>
+            <File_Version>2</File_Version>
+            <Source>
+                <System>OLQC-SC</System>
+                <Creator>OLQC-SC</Creator>
+                <Creator_Version>06.05.00</Creator_Version>
+                <Creation_Date>UTC=2026-05-28T17:56:59</Creation_Date>
+            </Source>
+        </Fixed_Header>
+    </Earth_Explorer_Header>
+    <Data_Block type="xml">
+        <report date="2026-05-28T17:56:59.409Z" gippVersion="1.0" globalStatus="PASSED">
+            <checkList>
+                <parentID>S2C_OPER_GIP_OLQCPA_MPC__20250210T000044_V20250211T000000</parentID>
+                <name>SENSOR_QUALITY</name>
+                <version>1.0</version>
+                <item class="http://www.esa.int/s2#pdi_level_1c_tile_container" className="PDI Level 1C Tile Folder" name="S2C_OPER_MSI_L1C_TL_2CPS_20260528T163849_A009017_T23KLR_N05.12" url="/mnt/nfs-l1-04/l1-processing/processing-id-55397-2026-05-28-16-58-03/TaskTable_20260528T165803/FORMAT_METADATA_TILE_L1C_ADAPT/output/PDI_DS_TILE_LIST/S2C_OPER_MSI_L1C_TL_2CPS_20260528T163849_A009017_T23KLR_N05.12/"/>
+                <check>
+                    <inspection creation="2026-05-28T17:56:59.367Z" duration="0" execution="2026-05-28T17:56:59.406Z" id="Missing_Lines" item="S2C_OPER_MTD_L1C_TL_2CPS_20260528T163849_A009017_T23KLR.xml" itemURL="/mnt/nfs-l1-04/l1-processing/processing-id-55397-2026-05-28-16-58-03/TaskTable_20260528T165803/FORMAT_METADATA_TILE_L1C_ADAPT/output/PDI_DS_TILE_LIST/S2C_OPER_MSI_L1C_TL_2CPS_20260528T163849_A009017_T23KLR_N05.12/S2C_OPER_MTD_L1C_TL_2CPS_20260528T163849_A009017_T23KLR.xml" name="Check the number of missing lines. " priority="5" processingStatus="done" status="PASSED"/>
+                    <message contentType="text/plain">No missing lines </message>
+                    <extraValues>
+                        <value name="MISSING_LINES">0</value>
+                    </extraValues>
+                </check>
+                <check>
+                    <inspection creation="2026-05-28T17:56:59.418Z" duration="12" execution="2026-05-28T17:56:59.444Z" id="Sensing_Time" item="S2C_OPER_MTD_L1C_TL_2CPS_20260528T163849_A009017_T23KLR.xml" itemURL="/mnt/nfs-l1-04/l1-processing/processing-id-55397-2026-05-28-16-58-03/TaskTable_20260528T165803/FORMAT_METADATA_TILE_L1C_ADAPT/output/PDI_DS_TILE_LIST/S2C_OPER_MSI_L1C_TL_2CPS_20260528T163849_A009017_T23KLR_N05.12/S2C_OPER_MTD_L1C_TL_2CPS_20260528T163849_A009017_T23KLR.xml" name="Check the consistency of the sensing time. " priority="5" processingStatus="done" status="PASSED"/>
+                    <message contentType="text/plain">Sensing time is valid </message>
+                    <extraValues>
+                        <value name="SENSING_TIME">2026-05-28T13:28:19.11758Z</value>
+                    </extraValues>
+                </check>
+                <check>
+                    <inspection creation="2026-05-28T17:56:59.458Z" duration="0" execution="2026-05-28T17:56:59.486Z" id="Corrupted_ISP" item="S2C_OPER_MTD_L1C_TL_2CPS_20260528T163849_A009017_T23KLR.xml" itemURL="/mnt/nfs-l1-04/l1-processing/processing-id-55397-2026-05-28-16-58-03/TaskTable_20260528T165803/FORMAT_METADATA_TILE_L1C_ADAPT/output/PDI_DS_TILE_LIST/S2C_OPER_MSI_L1C_TL_2CPS_20260528T163849_A009017_T23KLR_N05.12/S2C_OPER_MTD_L1C_TL_2CPS_20260528T163849_A009017_T23KLR.xml" name="Check the consistency of the granules. " priority="5" processingStatus="done" status="PASSED"/>
+                    <message contentType="text/plain">No Error detected. </message>
+                    <extraValues>
+                        <value name="CORRUPTED_ISP">0</value>
+                    </extraValues>
+                </check>
+                <check>
+                    <inspection creation="2026-05-28T17:56:59.725Z" duration="24" execution="2026-05-28T17:56:59.753Z" id="checkMetadata" item="S2C_OPER_MSI_L1C_TL_2CPS_20260528T163849_A009017_T23KLR_N05.12" itemURL="/mnt/nfs-l1-04/l1-processing/processing-id-55397-2026-05-28-16-58-03/TaskTable_20260528T165803/FORMAT_METADATA_TILE_L1C_ADAPT/output/PDI_DS_TILE_LIST/S2C_OPER_MSI_L1C_TL_2CPS_20260528T163849_A009017_T23KLR_N05.12/" name="Metadata file check. " priority="5" processingStatus="done" status="PASSED"/>
+                    <message contentType="text/plain">Metadata file is present.</message>
+                </check>
+            </checkList>
+        </report>
+    </Data_Block>
+</Earth_Explorer_File>
